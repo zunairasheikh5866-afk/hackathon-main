@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sahulat - Trusted Services at Your Doorstep</title>
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+  <link rel="stylesheet" href="style.css" />
+
+</head>
+<body>
+  <!-- 1. HEADER -->
+  <header class="header ">
+    <nav class="navbar sm:navbar-expand bg-1 fg-2  ">
+  <div class=" container-fluid ">
+    <a class="navbar-brand logo" href="#">Sahulat</a>
+    <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon" aria-hidden="true"></span>
+    </button>
+    <dialog class="drawer drawer-end" id="navbarNav " aria-labelledby="navbarNavLabel">
+      <div class="drawer-header ">
+        <h5 class="drawer-title" id="navbarNavLabel">Menu</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+      </div>
+      <div class="drawer-body d-flex justify-content-end ">
+        <ul class="navbar-nav  ">
+          <li class="nav-item">
+            <a class="nav-link active " aria-current="page" href="#categories"><span>Categories</span></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#providers"><span>Providers</span></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#booking"><span>Book Now</span></a>
+            <a href="#my-bookings">
+            <span class="badge-count">4</span></a>
+          </li>
+        </ul>
+      </div>
+    </dialog>
+  </div>
+</nav>
+    
+  </header>
+  <!-- HERO SECTION -->
+  <section class="hero ">
+    <div class="container">
+      <h1>Trusted Services at Your Doorstep</h1>
+      <div class="search-box">
+        <input class=" bg-dark p-2" type="text" placeholder="Search service or area e.g. Electrician, DHA..." />
+        <button type="button" class="btn-yellow">Search</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 CATEGORY CARDS -->
+  <section id="categories" class="categories-section">
+    <div class="container">
+      <div class="category-grid">
+        <div class="cat-card">
+          <div class="cat-icon"><i class="fa-solid fa-screwdriver-wrench text-success"></i></div>
+          <h3>Home Services</h3>
+        </div>
+        <div class="cat-card">
+          <div class="cat-icon"> <i class="fa-solid fa-heart-pulse"></i></div>
+          <h3>Health</h3>
+        </div>
+        <div class="cat-card">
+          <div class="cat-icon"><i class="fa-solid fa-credit-card"></i></div>
+          <h3>Bills & Top-ups</h3>
+        </div>
+        <div class="cat-card">
+          <div class="cat-icon">  <i class="fa-solid fa-graduation-cap"></i></div>
+          <h3>Education</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. SERVICE PROVIDERS & 3. PROVIDER PROFILE -->
+  <section id="providers" class="section">
+    <div class="container">
+      <h2 class="section-title">Service Providers</h2>
+
+      <!-- Filters -->
+      <div class="filters-row">
+        <div class="filter-box">
+          <label>Category</label>
+          <select>
+            <option>Home Services</option>
+            <option>Health</option>
+            <option>Bills & Top-ups</option>
+            <option>Education</option>
+          </select>
+        </div>
+        <div class="filter-box">
+          <label>Area</label>
+          <select>
+            <option>Areas Served</option>
+            <option>DHA</option>
+            <option>Gulberg</option>
+            <option>Clifton</option>
+          </select>
+        </div>
+      </div>
+
+     
+      <div class="providers-grid">
+
+        <!-- Card 1-->
+        <div class="provider-card">
+          <div class="card-top">
+            <img src="/imgs/download (1).jpg" alt="Mahnoor Javed" class="avatar" />
+            <div>
+              <h3>Mahnoor Javed</h3>
+              <span class="verified-badge">✓ Verified</span>
+            </div>
+          </div>
+          <div class="card-mid">
+            <span class="service-name">Deep Cleaning</span>
+            <span class="rating">★ 3.34</span>
+          </div>
+          <p class="areas-text">Areas Served: PECHS, Clifton, DHA, North Nazimabad</p>
+          <a href="#booking" class="btn-green">View Profile</a>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="provider-card">
+          <div class="card-top">
+            <img src="/imgs/image_8d4a87be.jpg" alt="Faisal Javed" class="avatar" />
+            <div>
+              <h3>Faisal Javed</h3>
+              <span class="verified-badge">✓ Verified</span>
+            </div>
+          </div>
+          <div class="card-mid">
+            <span class="service-name">Internet Bill</span>
+            <span class="rating">★ 3.98</span>
+          </div>
+          <p class="areas-text">Areas Served: DHA, Gulshan-e-Iqbal, Nazimabad, North Nazimabad, Saddar</p>
+          <a href="#booking" class="btn-green">View Profile</a>
+        </div>
+
+        <!-- Card 3-->
+        <div class="provider-card">
+          <div class="card-top">
+            <img src="/imgs/download.jpg" alt="Areeba Mirza" class="avatar" />
+            <div>
+              <h3>Areeba Mirza</h3>
+              <span class="verified-badge">✓ Verified</span>
+            </div>
+          </div>
+          <div class="card-mid">
+            <span class="service-name">Coding Class</span>
+            <span class="rating">★ 4.56</span>
+          </div>
+          <p class="areas-text">Areas Served: Gulshan-e-Iqbal, DHA</p>
+          <a href="#booking" class="btn-green">View Profile</a>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="provider-card">
+          <div class="card-top">
+            <img src="/imgs/images.jpg" alt="Sana Memon" class="avatar" />
+            <div>
+              <h3>Sana Memon</h3>
+              <span class="verified-badge">✓ Verified</span>
+            </div>
+          </div>
+          <div class="card-mid">
+            <span class="service-name">Electricity Bill</span>
+            <span class="rating">★ 3.21</span>
+          </div>
+          <p class="areas-text">Areas Served: North Nazimabad, Lyari, PECHS, Clifton, Korangi</p>
+          <a href="#booking" class="btn-green">View Profile</a>
+        </div>
+
+        <!-- Card 5-->
+        <div class="provider-card">
+          <div class="card-top">
+            <img src="/imgs/images (2).jpg" alt="Owais Sheikh" class="avatar" />
+            <div>
+              <h3>Owais Sheikh</h3>
+              <span class="verified-badge">✓ Verified</span>
+            </div>
+          </div>
+          <div class="card-mid">
+            <span class="service-name">Pest Control</span>
+            <span class="rating">★ 4.38</span>
+          </div>
+          <p class="areas-text">Areas Served: PECHS, North Nazimabad</p>
+          <a href="#booking" class="btn-green">View Profile</a>
+        </div>
+
+        <!-- Card 6-->
+        <div class="provider-card">
+          <div class="card-top">
+            <img src="/imgs/images (1).jpg" alt="Ahmed Raza" class="avatar" />
+            <div>
+              <h3>Ahmed Raza</h3>
+              <span class="verified-badge">✓ Verified</span>
+            </div>
+          </div>
+          <div class="card-mid">
+            <span class="service-name">Gas Bill</span>
+            <span class="rating">★ 4.63</span>
+          </div>
+          <p class="areas-text">Areas Served: FB Area, DHA, PECHS, North Nazimabad</p>
+          <a href="#booking" class="btn-green">View Profile</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- 4. BOOK A SERVICE FORM -->
+  <section id="booking" class="section">
+    <div class="container">
+      <h2 class="section-title">Book a Service</h2>
+      <div class="form-card">
+        <form>
+          <div class="form-row-2">
+            <div class="form-group">
+              <label>Full Name</label>
+              <input type="text" placeholder="Full Name" />
+            </div>
+            <div class="form-group">
+              <label>Phone Number</label>
+              <input type="tel" placeholder="Phone Number" />
+            </div>
+          </div>
+
+          <div class="form-row-3">
+            <div class="form-group">
+              <label>Area</label>
+              <select>
+                <option>Area</option>
+                <option>DHA</option>
+                <option>Gulberg</option>
+                <option>Clifton</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Date</label>
+              <input type="date" value="2026-12-06" />
+            </div>
+            <div class="form-group">
+              <label>Time Slot</label>
+              <select>
+                <option>09:00 AM - 12:00 PM</option>
+                <option>12:00 PM - 04:00 PM</option>
+                <option>04:00 PM - 08:00 PM</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Notes</label>
+            <textarea rows="3" placeholder="Notes in message"></textarea>
+          </div>
+
+          <div class="success-box">
+            ✓ Success! Your booking request has been submitted.
+          </div>
+
+          <button type="submit" class="btn-green btn-full">Confirm Booking</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. MY BOOKINGS -->
+  <section id="my-bookings" class="section">
+    <div class="container">
+      <h2 class="section-title">My Bookings</h2>
+      <div class="bookings-grid">
+
+        <div class="booking-item">
+          <div>
+            <h4>Pending 1</h4>
+            <p>Local Service: Pending</p>
+          </div>
+          <span class="chip chip-pending">Pending</span>
+        </div>
+
+        <div class="booking-item">
+          <div>
+            <h4>Confirmed 8</h4>
+            <p>Local Served: Pakistan</p>
+          </div>
+          <span class="chip chip-confirmed">Confirmed</span>
+        </div>
+
+        <div class="booking-item">
+          <div>
+            <h4>Completed 3</h4>
+            <p>Local Served: Completed</p>
+          </div>
+          <span class="chip chip-completed">Completed</span>
+        </div>
+
+        <div class="booking-item">
+          <div>
+            <h4>Cancelled 1</h4>
+            <p>Local Service: Pakistan</p>
+          </div>
+          <span class="chip chip-cancelled">Cancelled</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Sahulat Services. All rights reserved.</p>
+      <p class="footer-sub">Sahulat Everyday Services Pakistan</p>
+    </div>
+  </footer>
+<script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+</body>
+</html>
